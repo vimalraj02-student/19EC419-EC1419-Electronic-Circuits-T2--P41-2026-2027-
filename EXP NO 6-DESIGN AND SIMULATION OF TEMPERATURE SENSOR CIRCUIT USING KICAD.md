@@ -5,8 +5,14 @@
 <img width="610" height="705" alt="image" src="https://github.com/user-attachments/assets/57d61277-f756-40b8-bb07-26816646e588" />
 
 
-## Kicad circuit diagram
+## KICAD CIRCUIT DIAGRAM
 
-## output waveform
+<img width="1600" height="1359" alt="image" src="https://github.com/user-attachments/assets/d3f3e6ff-e449-405c-a2c6-d8cfc23f1bf3" />
 
-## result
+## OUTPUT WAVEFORM
+
+<img width="2560" height="1833" alt="image" src="https://github.com/user-attachments/assets/d3f9f0e4-09ee-41af-93a6-41a7fce66c9b" />
+
+## RESULT
+
+<img width="2560" height="904" alt="image" src="https://github.com/user-attachments/assets/320346f4-9b06-48d4-8236-e804b5be9446" />
