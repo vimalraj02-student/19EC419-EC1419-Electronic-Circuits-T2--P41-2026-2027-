@@ -8,10 +8,19 @@
 <img width="540" height="138" alt="image" src="https://github.com/user-attachments/assets/37828781-c043-496d-9cbf-caafe7d24c44" />
 
 
-## tabulation
+## TABULATION
 
-## output graph sheet
+<img width="2560" height="851" alt="image" src="https://github.com/user-attachments/assets/9e23057d-c26a-4e79-af1d-73f1b95b1296" />
 
-## calculation
+## OUTPUT GRAPH
 
-## result
+<img width="2560" height="641" alt="image" src="https://github.com/user-attachments/assets/fccd5de9-5da5-442e-a359-8cc234a874b4" />
+
+## CALCULATION
+
+<img width="2037" height="2420" alt="image" src="https://github.com/user-attachments/assets/95dc2b44-5c8b-4878-a10b-768d21d0d956" />
+
+## RESULT
+
+<img width="2560" height="1203" alt="image" src="https://github.com/user-attachments/assets/65c3176e-5d6a-4721-b98f-40c2ccd0a95b" />
+
