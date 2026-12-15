@@ -7,10 +7,16 @@
 <img width="613" height="121" alt="image" src="https://github.com/user-attachments/assets/676c5397-3c7c-4985-b376-2d3dbd73b1d9" />
 
 
-## tinker cad circuit diagram
+## TINKER CAD CIRCUIT DIAGRAM
 
-## ripple factor calculation
+<img width="1469" height="2560" alt="image" src="https://github.com/user-attachments/assets/69fb4f52-1061-4db8-b4aa-6c0610063578" />
 
-## output graph
+<img width="1488" height="2560" alt="image" src="https://github.com/user-attachments/assets/821300aa-20f3-4295-b284-efa8a24d8b78" />
 
-## result
+## OUTPUT GRAPH
+
+<img width="1796" height="2560" alt="image" src="https://github.com/user-attachments/assets/12149277-88bc-46af-866a-60e4d3b26646" />
+
+## RESULT
+
+<img width="1600" height="678" alt="image" src="https://github.com/user-attachments/assets/899fb557-f9e8-4bcf-a63f-b6c0bbe3202f" />
