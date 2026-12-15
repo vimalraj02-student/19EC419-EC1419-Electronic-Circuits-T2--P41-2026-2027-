@@ -5,11 +5,17 @@
 <img width="563" height="723" alt="image" src="https://github.com/user-attachments/assets/e1a89fbf-d626-49e8-b1da-2b83dc8b815f" />
 <img width="473" height="241" alt="image" src="https://github.com/user-attachments/assets/5fbed5fc-c914-4b0e-8bc5-a79b485eae36" />
 <img width="667" height="617" alt="image" src="https://github.com/user-attachments/assets/2ab72d77-7ba5-4b76-b175-344b0649a177" />
-<img width="622" height="172" alt="image" src="https://github.com/user-attachments/assets/d4958804-9629-445e-8652-f26394783512" />
 
 
-## Kicad circuit diagram
 
-## output waveform
+## KICAD CIRCUIT DIAGRAM
 
-## result
+<img width="2546" height="1748" alt="image" src="https://github.com/user-attachments/assets/21a6f151-ce2e-4ade-9b0c-379f44ebcbca" />
+
+## OUTPUT WAVEFORM
+
+<img width="2188" height="1814" alt="image" src="https://github.com/user-attachments/assets/da99d556-36a0-4e1d-839d-0c8b89b4707f" />
+
+## RESULT
+
+<img width="2560" height="1179" alt="image" src="https://github.com/user-attachments/assets/e889be08-9c84-4a53-976b-c72a42fa8e9d" />
