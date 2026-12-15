@@ -6,9 +6,10 @@
 <img width="725" height="297" alt="image" src="https://github.com/user-attachments/assets/43fa7cc6-9fe7-4d04-ae7c-2b330fde5048" />
 <img width="657" height="237" alt="image" src="https://github.com/user-attachments/assets/a0ed600c-09a4-4e95-abce-8df086ebec6b" />
 
+## ATTACH SEMILOG GRAPH
 
-## Tabulation
+<img width="1280" height="792" alt="image" src="https://github.com/user-attachments/assets/c1a6cf26-82c5-4407-8042-40655e3c0e50" />
 
-## attach semilog graph
+## RESULT
 
-## result
+<img width="2560" height="1233" alt="image" src="https://github.com/user-attachments/assets/0c761367-dfab-4461-9e2f-c16e10a3774c" />
