@@ -11,10 +11,14 @@
 <img width="670" height="212" alt="image" src="https://github.com/user-attachments/assets/bc13bd31-7d40-4d98-93b6-75e3acce59f1" />
 
 
-## circuit diagram
+## CIRCUIT DIAGRAM
 
-## graph
+<img width="1495" height="879" alt="image" src="https://github.com/user-attachments/assets/2e9bd766-4e2e-4b8e-b32a-09b86e4919de" />
 
-## calculation
+## GRAPH
 
-## result
+<img width="1600" height="1162" alt="image" src="https://github.com/user-attachments/assets/20226c33-4b65-449f-a9e8-e47440adf3f0" />
+
+## RESULT
+<img width="1484" height="712" alt="image" src="https://github.com/user-attachments/assets/58dfa034-5431-4e38-b436-59479ec353c8" />
+
