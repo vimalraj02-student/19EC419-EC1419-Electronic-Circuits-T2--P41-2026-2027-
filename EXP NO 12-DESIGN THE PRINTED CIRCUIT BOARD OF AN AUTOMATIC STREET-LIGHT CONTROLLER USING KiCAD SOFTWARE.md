@@ -7,10 +7,14 @@
 <img width="598" height="166" alt="image" src="https://github.com/user-attachments/assets/ef02174e-7587-497f-a06e-c379b0563eec" />
 
 
-## Kicad circuit diagram
+## KICAD CIRCUIT DIAGRAM
 
-## PCB layout view
+<img width="1767" height="1641" alt="image" src="https://github.com/user-attachments/assets/13575630-d5d1-44a4-b4c2-df128029b86a" />
 
-## PCB 3D view
+## PCB LAYOUT VIEW
 
-## result
+<img width="2560" height="1834" alt="image" src="https://github.com/user-attachments/assets/5571a70f-e327-4172-b0d3-6fbf7f35b760" />
+
+## RESULT
+
+<img width="2472" height="1484" alt="image" src="https://github.com/user-attachments/assets/baae515d-ba27-4fec-bec8-38d73d8af565" />
